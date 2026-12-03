@@ -1,0 +1,53 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Secours Espoir RDC - Guide Numérique pour Aumôniers</title><meta name="description" content="Guide de poche numérique hors-ligne pour aumôniers et travailleurs sociaux à Kinshasa : versets ciblés, prières et justice divine."><meta name="keywords" content="Kinshasa, aumônier, Makala, prière, délivrance, RDC, espoir, prison, marginalisés, hors-ligne"><link rel="canonical" href="https://danymumbere.github.io/secours-espoir-rdc/"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a7d6c"><meta property="og:type" content="website"><meta property="og:site_name" content="The Lamp's Mark"><meta property="og:title" content="Secours Espoir RDC - Guide Numérique pour Aumôniers"><meta property="og:description" content="Guide de poche numérique hors-ligne pour aumôniers et travailleurs sociaux à Kinshasa : versets ciblés, prières et justice divine."><meta property="og:url" content="https://danymumbere.github.io/secours-espoir-rdc/"><meta property="og:image" content="https://danymumbere.github.io/secours-espoir-rdc/og.svg"><meta property="og:image:alt" content="Secours Espoir RDC - Guide Numérique pour Aumôniers"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Secours Espoir RDC - Guide Numérique pour Aumôniers"><meta name="twitter:description" content="Guide de poche numérique hors-ligne pour aumôniers et travailleurs sociaux à Kinshasa : versets ciblés, prières et justice divine."><meta name="twitter:image" content="https://danymumbere.github.io/secours-espoir-rdc/og.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Secours Espoir RDC - Guide Numérique pour Aumôniers","description":"Guide de poche numérique hors-ligne pour aumôniers et travailleurs sociaux à Kinshasa : versets ciblés, prières et justice divine.","url":"https://danymumbere.github.io/secours-espoir-rdc/","applicationCategory":"LifestyleApplication","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"The Lamp's Mark","url":"https://thelampsmark.pages.dev/"}}</script><link rel="stylesheet" href="style.css"></head><body><div class="app-container">
+  
+    <h1>Secours Espoir RDC</h1>
+    <p class="subtitle">Guide de poche numérique — Kinshasa</p>
+    <nav class="app-nav" aria-label="Navigation principale">
+      <button id="nav-accueil" class="nav-btn active" data-feature="accueil-utile">Accueil</button>
+      <button id="nav-versets" class="nav-btn" data-feature="fonction-coeur-versets">Versets Ciblés</button>
+      <button id="nav-prieres" class="nav-btn" data-feature="contenu-reel-prieres">Prières de Délivrance</button>
+      <button id="nav-notes" class="nav-btn" data-feature="notes-personnelles">Notes de Terrain</button>
+      <button id="nav-partage" class="nav-btn" data-feature="partage-whatsapp">Partager WhatsApp</button>
+    </nav>
+  
+  <main class="app-main" data-feature="accessibilite-mobile">
+    <div id="msg-statut" class="statut-banner" data-feature="usage-hors-connexion">Mode 100% hors-ligne actif — Prêt pour le terrain à Kinshasa</div>
+    <section id="section-accueil" class="app-section active" data-feature="accueil-utile">
+      <h2>Section Accueil — Pensée et Verset du Jour</h2>
+      <p>Bienvenue dans votre guide de poche numérique pour les détenus, les marginalisés et les aumôniers à Kinshasa.</p>
+      <div id="container-verset-jour" class="verset-jour-content"></div>
+    </section>
+    <section id="section-versets" class="app-section" data-feature="fonction-coeur-versets">
+      <h2>Section Versets — Moteur de recherche de versets ciblés</h2>
+      <p>Rechercher un verset ou mot-clé dans notre base de données spirituelles.</p>
+      <input type="text" id="input-recherche" placeholder="Rechercher un verset ou mot-clé..." aria-label="Rechercher un verset ou mot-clé">
+      <select id="select-filtre-theme" aria-label="Filtrer par thématique">
+        <option value="">Filtrer par thématique</option>
+        <option value="peur">Peur & Angoisse</option>
+        <option value="justice">Justice Divine</option>
+        <option value="prison">Prison & Détention</option>
+        <option value="decouragement">Découragement</option>
+      </select>
+      <div id="container-versets" class="versets-list"></div>
+      <div data-feature="persistance-locale-favoris" style="display:none">Favoris hors-ligne</div>
+    </section>
+    <section id="section-prieres" class="app-section" data-feature="contenu-reel-prieres">
+      <h2>Section Prières — Bibliothèque de prières prêtes à l'emploi</h2>
+      <p>Prières de délivrance adaptées aux réalités des cellules et de la rue à Kinshasa.</p>
+      <div id="container-prieres" class="prieres-list"></div>
+    </section>
+    <section id="section-notes" class="app-section" data-feature="notes-personnelles">
+      <h2>Section Notes — Bloc-notes de terrain</h2>
+      <p>Nom du détenu ou lieu visité, requêtes de prière et observations.</p>
+      <input type="text" id="input-note-titre" placeholder="Nom du détenu ou lieu visité" aria-label="Nom du détenu ou lieu visité">
+      <textarea id="textarea-note-contenu" placeholder="Requête de prière ou observation" aria-label="Requête de prière ou observation"></textarea>
+      <button id="btn-sauvegarder-note" class="btn-primary">Enregistrer la note</button>
+      <div id="container-notes" class="notes-list"></div>
+    </section>
+    <section id="section-partage" class="app-section" data-feature="partage-whatsapp">
+      <h2>Section Partage — Générateur de message WhatsApp</h2>
+      <p>Partagez la parole de réconfort avec les réseaux de pasteurs et amis.</p>
+      <button id="btn-copier-whatsapp" class="btn-whatsapp">Copier le message WhatsApp</button>
+    </section>
+  </main>
+</div><footer class="tlm"><p>Créé par <a href="https://thelampsmark.pages.dev/" target="_blank" rel="noopener">The Lamp's Mark</a></p><p>Cette application est gratuite. Pour la soutenir : mobile money Africell <strong>0906253050</strong></p><p><a href="https://wa.me/?text=Secours%20Espoir%20RDC%20-%20Guide%20Num%C3%A9rique%20pour%20Aum%C3%B4niers%20https%3A%2F%2Fdanymumbere.github.io%2Fsecours-espoir-rdc%2F" target="_blank" rel="noopener">Partager sur WhatsApp</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdanymumbere.github.io%2Fsecours-espoir-rdc%2F" target="_blank" rel="noopener">Facebook</a> · <button type="button" id="tlm-share">Partager</button></p></footer><script>document.getElementById('tlm-share').onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>alert('Lien copié'))</script><script type="module" src="js/app.js"></script></body></html>
